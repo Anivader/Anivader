@@ -30,7 +30,7 @@ Currently building enterprise AI platforms at **University Health Network**—ta
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/GCP%20(Cloud%20Run%20%7C%20GCS)-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQL%20%2F%20SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square)
 ![LanceDB](https://img.shields.io/badge/LanceDB-FF6B4A?style=flat-square)
 
 ---
