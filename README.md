@@ -45,8 +45,3 @@ Currently building enterprise AI platforms at **University Health Network**—ta
 | **DocuParser** | Modular Document AI pipeline with layout detection, OCR, VLMs, spatial fuzzy grounding & tuned worker concurrency (`8 OCR / 32 LLM`) | `PP-DocLayoutV3`, `PaddleOCR`, `VLMs`, `Gemini Batch API` |
 | **Enterprise Decision Briefings** | Automated weekly Epic Clarity SQL + hybrid regex/LLM synthesis pipeline (>91% fidelity) adopted in live committee reviews | `Epic Clarity`, `SQL`, `Python`, `LLM Synthesis` |
 | **High-Throughput Extraction & Gateway** | Distributed batch inference across H100/L40 clusters (400k+ records, >4M calls, F1 >0.90) + `Langfuse` tracing, health checks & `ADFS`/`JWT` auth | `vLLM`, `Docker`, `Langfuse`, `TypeScript` |
-
-#### Open-Source & Research ML *(Public Repos)*
-- **Clinical Outcome Prediction (SRTR):** Reproducible ML pipelines on longitudinal transplant registry data — *[Link Repo]*
-- **Computational Pathology (WSI):** GPU-accelerated `PyTorch` training & inference workflows for whole-slide imaging — *[Link Repo]*
-- **Lightweight Biomedical Vision CNN:** 11k-parameter & high-efficiency CNN architectures (97% accuracy) for low-latency & holographic imaging — *[Link Repo]*
