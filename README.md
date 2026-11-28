@@ -6,7 +6,7 @@ Currently building enterprise AI platforms at **University Health Network**—ta
 
 - 🚀 **Shipping:** M365 Copilot & Slack AI agents, hybrid retrieval systems, modular Document AI pipelines, and automated executive/clinical decision-support workflows
 - ⚙️ **Focus Areas:** Multi-GPU `vLLM` inference, `Langfuse` observability & evals, `FastAPI` + Google Cloud Run services, and enterprise SQL + LLM orchestration
-- 📫 **Reach me:** [anirudhgangadhar@gmail.com](mailto:anirudhgangadhar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anirudh-gangadhar) · [Google Scholar](https://scholar.google.com/citations?user=TvF9Kd0AAAAJ&hl=en)
+- 📫 **Reach me:** [anirudhgangadhar@gmail.com](mailto:anirudhgangadhar@gmail.com) · [LinkedIn](https://www.linkedin.com/in/anirudh-gangadhar)
 - 💬 **Off the clock:** Birding enthusiast & chess geek
 
 ---
