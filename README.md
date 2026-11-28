@@ -1,4 +1,4 @@
-# Hi, I'm Anirudh (Ani) Gangadhar, PhD 👋
+# Hi, I'm Anirudh (Ani) Gangadhar 👋
 
 **AI Engineer** based in the Greater Toronto Area, specializing in **Agentic Workflows, Production RAG, Document AI, and High-Throughput LLM Systems**.
 
