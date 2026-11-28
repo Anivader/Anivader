@@ -2,7 +2,7 @@
 
 **AI Engineer** based in the Greater Toronto Area, specializing in **Agentic Workflows, Production RAG, Document AI, and High-Throughput LLM Systems**.
 
-Currently building enterprise AI platforms at **University Health Network (UHN DATA)**—taking LLM systems from prototype to production under strict privacy, latency, and governance constraints.
+Currently building enterprise AI platforms at **University Health Network**—taking LLM systems from prototype to production under strict privacy, latency, and governance constraints.
 
 - 🚀 **Shipping:** M365 Copilot & Slack AI agents, hybrid retrieval systems, modular Document AI pipelines, and automated executive/clinical decision-support workflows
 - ⚙️ **Focus Areas:** Multi-GPU `vLLM` inference, `Langfuse` observability & evals, `FastAPI` + Google Cloud Run services, and enterprise SQL + LLM orchestration
